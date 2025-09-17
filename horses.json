@@ -1,0 +1,22 @@
+{
+  "stallions": [
+    {
+      "slug": "raju",
+      "name": "Raju",
+      "farm_name": "Sunrise Marwari Farm",
+      "description": "Raju is a champion Marwari stallion known for his graceful gait and strong build.",
+      "age": 30,
+      "breed": "Marwari",
+      "height": "60 inches",
+      "color": "Brown",
+      "stud_fee": "₹15,000",
+      "images": [
+        "images/raju-1.jpg",
+        "images/raju-2.jpg",
+        "images/raju-3.jpg",
+        "images/raju-4.jpg"
+      ],
+      "video_url": "https://www.youtube.com/embed/YOUR_VIDEO_ID"
+    }
+  ]
+}

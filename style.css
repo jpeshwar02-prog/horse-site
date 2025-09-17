@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8f9fa;
+}
+
+.horse-container {
+  max-width: 960px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Carousel */
+.carousel {
+  position: relative;
+  overflow: hidden;
+}
+.carousel img {
+  width: 100%;
+  height: auto;
+  display: none;
+}
+.carousel img.active {
+  display: block;
+}
+.carousel .controls {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  transform: translateY(-50%);
+}
+.carousel button {
+  background: rgba(0,0,0,0.5);
+  color: #fff;
+  border: none;
+  font-size: 2rem;
+  padding: 0.4em 0.8em;
+  cursor: pointer;
+}
+
+/* Horse info */
+.horse-info {
+  text-align: center;
+  margin: 30px 0;
+}
+.horse-info h1 {
+  font-size: 2rem;
+  margin: 0;
+}
+.farm {
+  color: #555;
+  margin: 5px 0 15px;
+}
+.description {
+  font-size: 1rem;
+  color: #333;
+}
+
+/* Horse details */
+.horse-details {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+}
+.horse-details ul {
+  list-style: none;
+  padding: 0;
+}
+.horse-details li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+.horse-details li:last-child {
+  border-bottom: none;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .horse-details {
+    padding: 15px;
+  }
+}
+
+
+.carousel iframe {
+  width: 100%;
+  height: 450px;
+  border: none;
+  display: none;
+}
+.carousel iframe.active {
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .carousel iframe {
+    height: 250px;
+  }
+}
